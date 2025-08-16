@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "3OLIDTS-FerminPalacios-02py_IA", "3OLIDTS-FerminPalacios-02py_IA\3OLIDTS-FerminPalacios-02py_IA.pyproj", "{0BD767E0-81AC-490B-8A42-121E4ABAE83B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0BD767E0-81AC-490B-8A42-121E4ABAE83B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0BD767E0-81AC-490B-8A42-121E4ABAE83B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EBEFAB7F-C77C-4F31-9E10-BA4C99E04A64}
+	EndGlobalSection
+EndGlobal
